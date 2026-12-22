@@ -1,0 +1,122 @@
+[
+  {
+    "id": "PW001",
+    "name": "Gnana Bharathi Campus Gate (BU)",
+    "category": "school",
+    "lat": 12.9445,
+    "lng": 77.5018,
+    "radius_m": 280,
+    "windows": [
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], "start_ist": "08:00", "end_ist": "10:15", "slowdown_factor": 1.35, "extra_mins": 4.0},
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri"], "start_ist": "16:30", "end_ist": "18:15", "slowdown_factor": 1.3, "extra_mins": 3.5}
+    ]
+  },
+  {
+    "id": "PW002",
+    "name": "National Public School, Kengeri",
+    "category": "school",
+    "lat": 12.9132,
+    "lng": 77.4848,
+    "radius_m": 240,
+    "windows": [
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], "start_ist": "07:45", "end_ist": "09:15", "slowdown_factor": 1.4, "extra_mins": 4.0},
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri"], "start_ist": "14:45", "end_ist": "16:15", "slowdown_factor": 1.35, "extra_mins": 3.5}
+    ]
+  },
+  {
+    "id": "PW003",
+    "name": "Kengeri Vegetable & Flower Market",
+    "category": "market",
+    "lat": 12.9094,
+    "lng": 77.4832,
+    "radius_m": 260,
+    "windows": [
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "start_ist": "06:30", "end_ist": "10:30", "slowdown_factor": 1.45, "extra_mins": 4.5},
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "start_ist": "17:00", "end_ist": "20:30", "slowdown_factor": 1.5, "extra_mins": 5.0}
+    ]
+  },
+  {
+    "id": "PW004",
+    "name": "Rajarajeshwari Temple Arch (RR Nagar)",
+    "category": "temple",
+    "lat": 12.9265,
+    "lng": 77.5192,
+    "radius_m": 260,
+    "windows": [
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "start_ist": "07:00", "end_ist": "10:00", "slowdown_factor": 1.3, "extra_mins": 3.0},
+      {"days": ["Tue", "Fri", "Sat", "Sun"], "start_ist": "17:30", "end_ist": "21:00", "slowdown_factor": 1.45, "extra_mins": 4.5}
+    ]
+  },
+  {
+    "id": "PW005",
+    "name": "Gali Anjaneya Temple (Mysore Rd)",
+    "category": "temple",
+    "lat": 12.9522,
+    "lng": 77.5425,
+    "radius_m": 250,
+    "windows": [
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "start_ist": "07:30", "end_ist": "10:30", "slowdown_factor": 1.35, "extra_mins": 3.5},
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "start_ist": "17:30", "end_ist": "20:45", "slowdown_factor": 1.4, "extra_mins": 4.0}
+    ]
+  },
+  {
+    "id": "PW006",
+    "name": "Vijayanagar Metro Market Strip",
+    "category": "market",
+    "lat": 12.9718,
+    "lng": 77.5305,
+    "radius_m": 290,
+    "windows": [
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "start_ist": "08:00", "end_ist": "11:00", "slowdown_factor": 1.35, "extra_mins": 3.5},
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "start_ist": "17:00", "end_ist": "21:15", "slowdown_factor": 1.5, "extra_mins": 5.0}
+    ]
+  },
+  {
+    "id": "PW007",
+    "name": "Baldwin / RV Road School Cluster",
+    "category": "school",
+    "lat": 12.9588,
+    "lng": 77.5528,
+    "radius_m": 250,
+    "windows": [
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], "start_ist": "07:45", "end_ist": "09:30", "slowdown_factor": 1.4, "extra_mins": 4.0},
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri"], "start_ist": "15:00", "end_ist": "16:30", "slowdown_factor": 1.35, "extra_mins": 3.5}
+    ]
+  },
+  {
+    "id": "PW008",
+    "name": "KR Market / Kalasipalya Core",
+    "category": "market",
+    "lat": 12.9632,
+    "lng": 77.5754,
+    "radius_m": 320,
+    "windows": [
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "start_ist": "06:00", "end_ist": "11:30", "slowdown_factor": 1.6, "extra_mins": 6.0},
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "start_ist": "16:30", "end_ist": "21:00", "slowdown_factor": 1.55, "extra_mins": 5.5}
+    ]
+  },
+  {
+    "id": "PW009",
+    "name": "Shraddha / RR Nagar School Zone",
+    "category": "school",
+    "lat": 12.9228,
+    "lng": 77.5152,
+    "radius_m": 240,
+    "windows": [
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], "start_ist": "08:00", "end_ist": "09:30", "slowdown_factor": 1.35, "extra_mins": 3.5},
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri"], "start_ist": "15:00", "end_ist": "16:30", "slowdown_factor": 1.3, "extra_mins": 3.0}
+    ]
+  },
+  {
+    "id": "PW010",
+    "name": "Kadu Malleshwara Temple (Vijayanagar Link)",
+    "category": "temple",
+    "lat": 12.9762,
+    "lng": 77.5625,
+    "radius_m": 230,
+    "windows": [
+      {"days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "start_ist": "07:00", "end_ist": "09:30", "slowdown_factor": 1.25, "extra_mins": 2.5},
+      {"days": ["Sat", "Sun", "Mon"], "start_ist": "18:00", "end_ist": "21:00", "slowdown_factor": 1.4, "extra_mins": 4.0}
+    ]
+  }
+]

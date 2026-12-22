@@ -1,0 +1,1917 @@
+{
+ "source": "extracted from api.py embedded snapshot",
+ "count": 273,
+ "crossings": [
+  {
+   "id": 293711133,
+   "name": "Level Crossing #293711133",
+   "lat": 12.8527207,
+   "lon": 77.711115,
+   "barrier": "full"
+  },
+  {
+   "id": 293714686,
+   "name": "Level Crossing #293714686",
+   "lat": 13.0382285,
+   "lon": 77.6102561,
+   "barrier": "unknown"
+  },
+  {
+   "id": 347295382,
+   "name": "Level Crossing #347295382",
+   "lat": 12.9746665,
+   "lon": 77.5684848,
+   "barrier": "unknown"
+  },
+  {
+   "id": 352902972,
+   "name": "Level Crossing #352902972",
+   "lat": 12.9314985,
+   "lon": 77.5063591,
+   "barrier": "full"
+  },
+  {
+   "id": 443219241,
+   "name": "Level Crossing #443219241",
+   "lat": 13.0212479,
+   "lon": 77.623331,
+   "barrier": "unknown"
+  },
+  {
+   "id": 456132384,
+   "name": "Level Crossing #456132384",
+   "lat": 12.9747279,
+   "lon": 77.568318,
+   "barrier": "unknown"
+  },
+  {
+   "id": 595302080,
+   "name": "Agara level crossing",
+   "lat": 13.0321508,
+   "lon": 77.6537077,
+   "barrier": "unknown"
+  },
+  {
+   "id": 648122956,
+   "name": "Level Crossing #648122956",
+   "lat": 13.1473919,
+   "lon": 77.5702324,
+   "barrier": "unknown"
+  },
+  {
+   "id": 648127824,
+   "name": "Level Crossing #648127824",
+   "lat": 13.13127,
+   "lon": 77.5757269,
+   "barrier": "unknown"
+  },
+  {
+   "id": 648127828,
+   "name": "Level Crossing #648127828",
+   "lat": 13.1312979,
+   "lon": 77.5757695,
+   "barrier": "unknown"
+  },
+  {
+   "id": 695068066,
+   "name": "Level Crossing #695068066",
+   "lat": 12.9087734,
+   "lon": 77.7057481,
+   "barrier": "full"
+  },
+  {
+   "id": 695079388,
+   "name": "Level Crossing #695079388",
+   "lat": 12.857,
+   "lon": 77.7106626,
+   "barrier": "full"
+  },
+  {
+   "id": 695117609,
+   "name": "Level Crossing #695117609",
+   "lat": 12.8393222,
+   "lon": 77.7123533,
+   "barrier": "full"
+  },
+  {
+   "id": 699722362,
+   "name": "Level Crossing #699722362",
+   "lat": 13.1192594,
+   "lon": 77.5834017,
+   "barrier": "full"
+  },
+  {
+   "id": 1024500711,
+   "name": "Level Crossing #1024500711",
+   "lat": 12.9661448,
+   "lon": 77.7033584,
+   "barrier": "full"
+  },
+  {
+   "id": 1024656602,
+   "name": "Level Crossing #1024656602",
+   "lat": 12.9482901,
+   "lon": 77.7057956,
+   "barrier": "unknown"
+  },
+  {
+   "id": 1147826190,
+   "name": "Level Crossing #1147826190",
+   "lat": 13.0388928,
+   "lon": 77.5521424,
+   "barrier": "unknown"
+  },
+  {
+   "id": 1232839879,
+   "name": "Level Crossing #1232839879",
+   "lat": 13.0460411,
+   "lon": 77.5651661,
+   "barrier": "unknown"
+  },
+  {
+   "id": 1285970770,
+   "name": "Level Crossing #1285970770",
+   "lat": 12.923572,
+   "lon": 77.493973,
+   "barrier": "full"
+  },
+  {
+   "id": 1485692933,
+   "name": "Level Crossing #1485692933",
+   "lat": 13.0675008,
+   "lon": 77.5158994,
+   "barrier": "unknown"
+  },
+  {
+   "id": 1582740766,
+   "name": "Level Crossing #1582740766",
+   "lat": 12.9836957,
+   "lon": 77.6798201,
+   "barrier": "no"
+  },
+  {
+   "id": 1586674044,
+   "name": "Level Crossing #1586674044",
+   "lat": 13.0288039,
+   "lon": 77.6157705,
+   "barrier": "unknown"
+  },
+  {
+   "id": 1625434225,
+   "name": "Level Crossing #1625434225",
+   "lat": 12.9314381,
+   "lon": 77.5063746,
+   "barrier": "full"
+  },
+  {
+   "id": 1634931782,
+   "name": "Level Crossing #1634931782",
+   "lat": 12.9963823,
+   "lon": 77.7433922,
+   "barrier": "unknown"
+  },
+  {
+   "id": 1780473771,
+   "name": "Level Crossing #1780473771",
+   "lat": 12.9689802,
+   "lon": 77.5593862,
+   "barrier": "unknown"
+  },
+  {
+   "id": 1817566746,
+   "name": "Level Crossing #1817566746",
+   "lat": 12.908848,
+   "lon": 77.7058037,
+   "barrier": "double_half"
+  },
+  {
+   "id": 1857119521,
+   "name": "Level Crossing #1857119521",
+   "lat": 13.0135182,
+   "lon": 77.6215423,
+   "barrier": "unknown"
+  },
+  {
+   "id": 1894246671,
+   "name": "Level Crossing #1894246671",
+   "lat": 13.1004499,
+   "lon": 77.4806401,
+   "barrier": "unknown"
+  },
+  {
+   "id": 2260041583,
+   "name": "Level Crossing #2260041583",
+   "lat": 13.0130197,
+   "lon": 77.5582892,
+   "barrier": "full"
+  },
+  {
+   "id": 2260041586,
+   "name": "Level Crossing #2260041586",
+   "lat": 13.0129863,
+   "lon": 77.5582464,
+   "barrier": "full"
+  },
+  {
+   "id": 2613372143,
+   "name": "Level Crossing #2613372143",
+   "lat": 13.0258662,
+   "lon": 77.5500517,
+   "barrier": "unknown"
+  },
+  {
+   "id": 2713433863,
+   "name": "Level Crossing #2713433863",
+   "lat": 12.9914475,
+   "lon": 77.6558601,
+   "barrier": "unknown"
+  },
+  {
+   "id": 3247853056,
+   "name": "Level Crossing #3247853056",
+   "lat": 12.9769555,
+   "lon": 77.6548592,
+   "barrier": "no"
+  },
+  {
+   "id": 3265462761,
+   "name": "Level Crossing #3265462761",
+   "lat": 13.0545636,
+   "lon": 77.5692503,
+   "barrier": "full"
+  },
+  {
+   "id": 3298493354,
+   "name": "Level Crossing #3298493354",
+   "lat": 12.9870139,
+   "lon": 77.6482744,
+   "barrier": "unknown"
+  },
+  {
+   "id": 3298493355,
+   "name": "Level Crossing #3298493355",
+   "lat": 12.987122,
+   "lon": 77.6482912,
+   "barrier": "unknown"
+  },
+  {
+   "id": 3307010995,
+   "name": "Level Crossing #3307010995",
+   "lat": 13.0257764,
+   "lon": 77.5499571,
+   "barrier": "unknown"
+  },
+  {
+   "id": 3421011734,
+   "name": "Level Crossing #3421011734",
+   "lat": 12.9741763,
+   "lon": 77.5681494,
+   "barrier": "unknown"
+  },
+  {
+   "id": 3421011753,
+   "name": "Level Crossing #3421011753",
+   "lat": 12.9753003,
+   "lon": 77.5678103,
+   "barrier": "unknown"
+  },
+  {
+   "id": 3421011759,
+   "name": "Level Crossing #3421011759",
+   "lat": 12.9756345,
+   "lon": 77.5674356,
+   "barrier": "unknown"
+  },
+  {
+   "id": 3526244051,
+   "name": "Level Crossing #3526244051",
+   "lat": 13.0040921,
+   "lon": 77.6361328,
+   "barrier": "unknown"
+  },
+  {
+   "id": 3526244052,
+   "name": "Level Crossing #3526244052",
+   "lat": 13.0042021,
+   "lon": 77.6361203,
+   "barrier": "unknown"
+  },
+  {
+   "id": 3559322204,
+   "name": "Level Crossing #3559322204",
+   "lat": 13.0334551,
+   "lon": 77.6120334,
+   "barrier": "unknown"
+  },
+  {
+   "id": 3639546822,
+   "name": "Level Crossing #3639546822",
+   "lat": 13.0281457,
+   "lon": 77.5490828,
+   "barrier": "no"
+  },
+  {
+   "id": 3639546831,
+   "name": "Level Crossing #3639546831",
+   "lat": 13.0281303,
+   "lon": 77.5490215,
+   "barrier": "no"
+  },
+  {
+   "id": 3755598066,
+   "name": "Level Crossing #3755598066",
+   "lat": 12.9799712,
+   "lon": 77.5693921,
+   "barrier": "unknown"
+  },
+  {
+   "id": 3755602074,
+   "name": "Level Crossing #3755602074",
+   "lat": 12.9799463,
+   "lon": 77.5694413,
+   "barrier": "unknown"
+  },
+  {
+   "id": 3755686254,
+   "name": "Level Crossing #3755686254",
+   "lat": 12.9746606,
+   "lon": 77.5684985,
+   "barrier": "unknown"
+  },
+  {
+   "id": 3756259530,
+   "name": "Level Crossing #3756259530",
+   "lat": 12.979887,
+   "lon": 77.5695471,
+   "barrier": "unknown"
+  },
+  {
+   "id": 3756259532,
+   "name": "Level Crossing #3756259532",
+   "lat": 12.9799117,
+   "lon": 77.5694971,
+   "barrier": "unknown"
+  },
+  {
+   "id": 3756259542,
+   "name": "Level Crossing #3756259542",
+   "lat": 12.9803057,
+   "lon": 77.5691764,
+   "barrier": "unknown"
+  },
+  {
+   "id": 3756264412,
+   "name": "Level Crossing #3756264412",
+   "lat": 12.9800466,
+   "lon": 77.569272,
+   "barrier": "unknown"
+  },
+  {
+   "id": 3764952269,
+   "name": "Level Crossing #3764952269",
+   "lat": 13.0281411,
+   "lon": 77.5491496,
+   "barrier": "no"
+  },
+  {
+   "id": 3764952270,
+   "name": "Level Crossing #3764952270",
+   "lat": 13.0281314,
+   "lon": 77.5491985,
+   "barrier": "no"
+  },
+  {
+   "id": 3792218471,
+   "name": "Level Crossing #3792218471",
+   "lat": 12.9939398,
+   "lon": 77.6318548,
+   "barrier": "full"
+  },
+  {
+   "id": 4076305539,
+   "name": "Level Crossing #4076305539",
+   "lat": 12.9939832,
+   "lon": 77.6318652,
+   "barrier": "unknown"
+  },
+  {
+   "id": 4108357565,
+   "name": "Level Crossing #4108357565",
+   "lat": 13.0256467,
+   "lon": 77.5503374,
+   "barrier": "unknown"
+  },
+  {
+   "id": 4108357567,
+   "name": "Level Crossing #4108357567",
+   "lat": 13.0256581,
+   "lon": 77.5503843,
+   "barrier": "unknown"
+  },
+  {
+   "id": 4108357568,
+   "name": "Level Crossing #4108357568",
+   "lat": 13.0256694,
+   "lon": 77.5504361,
+   "barrier": "unknown"
+  },
+  {
+   "id": 4108357569,
+   "name": "Level Crossing #4108357569",
+   "lat": 13.0256841,
+   "lon": 77.5504719,
+   "barrier": "unknown"
+  },
+  {
+   "id": 4108357570,
+   "name": "Level Crossing #4108357570",
+   "lat": 13.0257509,
+   "lon": 77.5498328,
+   "barrier": "unknown"
+  },
+  {
+   "id": 4108357573,
+   "name": "Level Crossing #4108357573",
+   "lat": 13.0257764,
+   "lon": 77.5499079,
+   "barrier": "unknown"
+  },
+  {
+   "id": 4304639893,
+   "name": "Level Crossing #4304639893",
+   "lat": 12.9689385,
+   "lon": 77.5593736,
+   "barrier": "unknown"
+  },
+  {
+   "id": 4597636749,
+   "name": "Level Crossing #4597636749",
+   "lat": 13.0790196,
+   "lon": 77.6104134,
+   "barrier": "unknown"
+  },
+  {
+   "id": 4940340191,
+   "name": "Level Crossing #4940340191",
+   "lat": 13.1192275,
+   "lon": 77.5833471,
+   "barrier": "full"
+  },
+  {
+   "id": 5073663757,
+   "name": "Level Crossing #5073663757",
+   "lat": 12.9922942,
+   "lon": 77.6463924,
+   "barrier": "unknown"
+  },
+  {
+   "id": 5073663758,
+   "name": "Level Crossing #5073663758",
+   "lat": 12.992307,
+   "lon": 77.6464456,
+   "barrier": "unknown"
+  },
+  {
+   "id": 5073663781,
+   "name": "Level Crossing #5073663781",
+   "lat": 13.032207,
+   "lon": 77.6537214,
+   "barrier": "unknown"
+  },
+  {
+   "id": 5073663799,
+   "name": "Level Crossing #5073663799",
+   "lat": 13.0790284,
+   "lon": 77.6104979,
+   "barrier": "unknown"
+  },
+  {
+   "id": 5781414900,
+   "name": "Level Crossing #5781414900",
+   "lat": 12.9019199,
+   "lon": 77.7064082,
+   "barrier": "no"
+  },
+  {
+   "id": 6021366281,
+   "name": "Level Crossing #6021366281",
+   "lat": 13.0460025,
+   "lon": 77.5651764,
+   "barrier": "unknown"
+  },
+  {
+   "id": 6022274873,
+   "name": "Level Crossing #6022274873",
+   "lat": 13.0281202,
+   "lon": 77.548973,
+   "barrier": "no"
+  },
+  {
+   "id": 6068630335,
+   "name": "Level Crossing #6068630335",
+   "lat": 12.974186,
+   "lon": 77.5681069,
+   "barrier": "unknown"
+  },
+  {
+   "id": 6068630353,
+   "name": "Level Crossing #6068630353",
+   "lat": 12.9742022,
+   "lon": 77.5680397,
+   "barrier": "unknown"
+  },
+  {
+   "id": 6068630354,
+   "name": "Level Crossing #6068630354",
+   "lat": 12.9741578,
+   "lon": 77.5682002,
+   "barrier": "unknown"
+  },
+  {
+   "id": 6068630368,
+   "name": "Level Crossing #6068630368",
+   "lat": 12.9799953,
+   "lon": 77.569355,
+   "barrier": "unknown"
+  },
+  {
+   "id": 6068630549,
+   "name": "Level Crossing #6068630549",
+   "lat": 12.9742243,
+   "lon": 77.5679171,
+   "barrier": "unknown"
+  },
+  {
+   "id": 6068630558,
+   "name": "Level Crossing #6068630558",
+   "lat": 12.9742153,
+   "lon": 77.5679705,
+   "barrier": "unknown"
+  },
+  {
+   "id": 6068630706,
+   "name": "Level Crossing #6068630706",
+   "lat": 12.9752279,
+   "lon": 77.5678675,
+   "barrier": "unknown"
+  },
+  {
+   "id": 6068773193,
+   "name": "Level Crossing #6068773193",
+   "lat": 12.9746316,
+   "lon": 77.5685732,
+   "barrier": "unknown"
+  },
+  {
+   "id": 6068773198,
+   "name": "Level Crossing #6068773198",
+   "lat": 12.9746084,
+   "lon": 77.5686322,
+   "barrier": "unknown"
+  },
+  {
+   "id": 6075134761,
+   "name": "Level Crossing #6075134761",
+   "lat": 13.0545264,
+   "lon": 77.5692851,
+   "barrier": "full"
+  },
+  {
+   "id": 6141603066,
+   "name": "Level Crossing #6141603066",
+   "lat": 13.0929259,
+   "lon": 77.488712,
+   "barrier": "unknown"
+  },
+  {
+   "id": 6195764243,
+   "name": "Level Crossing #6195764243",
+   "lat": 13.0051458,
+   "lon": 77.6411467,
+   "barrier": "unknown"
+  },
+  {
+   "id": 6327469936,
+   "name": "Level Crossing #6327469936",
+   "lat": 12.895853,
+   "lon": 77.4551526,
+   "barrier": "full"
+  },
+  {
+   "id": 6327469937,
+   "name": "Level Crossing #6327469937",
+   "lat": 12.8958056,
+   "lon": 77.4551781,
+   "barrier": "full"
+  },
+  {
+   "id": 6331168521,
+   "name": "Level Crossing #6331168521",
+   "lat": 13.0106325,
+   "lon": 77.6650768,
+   "barrier": "unknown"
+  },
+  {
+   "id": 6331168522,
+   "name": "Level Crossing #6331168522",
+   "lat": 13.0107149,
+   "lon": 77.6651111,
+   "barrier": "unknown"
+  },
+  {
+   "id": 6952164932,
+   "name": "Level Crossing #6952164932",
+   "lat": 12.9384995,
+   "lon": 77.5153632,
+   "barrier": "unknown"
+  },
+  {
+   "id": 6952164933,
+   "name": "Level Crossing #6952164933",
+   "lat": 12.9384722,
+   "lon": 77.5153844,
+   "barrier": "unknown"
+  },
+  {
+   "id": 6952164934,
+   "name": "Level Crossing #6952164934",
+   "lat": 12.9384601,
+   "lon": 77.5153938,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7123785495,
+   "name": "Level Crossing #7123785495",
+   "lat": 12.9937999,
+   "lon": 77.7677788,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7247396090,
+   "name": "Level Crossing #7247396090",
+   "lat": 13.1000984,
+   "lon": 77.4803276,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7247396091,
+   "name": "Level Crossing #7247396091",
+   "lat": 13.1004199,
+   "lon": 77.4806164,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7436997120,
+   "name": "Level Crossing #7436997120",
+   "lat": 13.0244382,
+   "lon": 77.6220742,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684351,
+   "name": "Level Crossing #7731684351",
+   "lat": 12.9924262,
+   "lon": 77.6567122,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684352,
+   "name": "Level Crossing #7731684352",
+   "lat": 12.9926471,
+   "lon": 77.6565608,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684353,
+   "name": "Level Crossing #7731684353",
+   "lat": 12.9923548,
+   "lon": 77.6567612,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684354,
+   "name": "Level Crossing #7731684354",
+   "lat": 12.9925359,
+   "lon": 77.656637,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684355,
+   "name": "Level Crossing #7731684355",
+   "lat": 12.9924624,
+   "lon": 77.6566874,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684356,
+   "name": "Level Crossing #7731684356",
+   "lat": 12.9922099,
+   "lon": 77.6568601,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684357,
+   "name": "Level Crossing #7731684357",
+   "lat": 12.9921761,
+   "lon": 77.6568833,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684358,
+   "name": "Level Crossing #7731684358",
+   "lat": 12.9923218,
+   "lon": 77.6567838,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684359,
+   "name": "Level Crossing #7731684359",
+   "lat": 12.992283,
+   "lon": 77.6568104,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684360,
+   "name": "Level Crossing #7731684360",
+   "lat": 12.992497,
+   "lon": 77.6566637,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684361,
+   "name": "Level Crossing #7731684361",
+   "lat": 12.9923918,
+   "lon": 77.6567358,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684362,
+   "name": "Level Crossing #7731684362",
+   "lat": 12.9922482,
+   "lon": 77.6568342,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684363,
+   "name": "Level Crossing #7731684363",
+   "lat": 12.9926102,
+   "lon": 77.6565861,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684364,
+   "name": "Level Crossing #7731684364",
+   "lat": 12.9925756,
+   "lon": 77.6566098,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684365,
+   "name": "Level Crossing #7731684365",
+   "lat": 12.9921391,
+   "lon": 77.6569088,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684366,
+   "name": "Level Crossing #7731684366",
+   "lat": 12.9926897,
+   "lon": 77.6565317,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684367,
+   "name": "Level Crossing #7731684367",
+   "lat": 12.9916959,
+   "lon": 77.6557363,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684368,
+   "name": "Level Crossing #7731684368",
+   "lat": 12.9916413,
+   "lon": 77.6557581,
+   "barrier": "unknown"
+  },
+  {
+   "id": 7731684369,
+   "name": "Level Crossing #7731684369",
+   "lat": 12.9915641,
+   "lon": 77.655789,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315799,
+   "name": "Level Crossing #8021315799",
+   "lat": 12.9964102,
+   "lon": 77.7313903,
+   "barrier": "no"
+  },
+  {
+   "id": 8021315800,
+   "name": "Level Crossing #8021315800",
+   "lat": 12.9964957,
+   "lon": 77.7313738,
+   "barrier": "no"
+  },
+  {
+   "id": 8021315801,
+   "name": "Level Crossing #8021315801",
+   "lat": 12.9965809,
+   "lon": 77.7313574,
+   "barrier": "no"
+  },
+  {
+   "id": 8021315802,
+   "name": "Level Crossing #8021315802",
+   "lat": 12.9966354,
+   "lon": 77.7313469,
+   "barrier": "no"
+  },
+  {
+   "id": 8021315803,
+   "name": "Level Crossing #8021315803",
+   "lat": 12.9986121,
+   "lon": 77.7424694,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315804,
+   "name": "Level Crossing #8021315804",
+   "lat": 12.9986497,
+   "lon": 77.7424559,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315805,
+   "name": "Level Crossing #8021315805",
+   "lat": 12.9986029,
+   "lon": 77.7419775,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315806,
+   "name": "Level Crossing #8021315806",
+   "lat": 12.9985651,
+   "lon": 77.7419875,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315807,
+   "name": "Level Crossing #8021315807",
+   "lat": 12.9975479,
+   "lon": 77.7365029,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315808,
+   "name": "Level Crossing #8021315808",
+   "lat": 12.9976009,
+   "lon": 77.7365142,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315809,
+   "name": "Level Crossing #8021315809",
+   "lat": 12.9983196,
+   "lon": 77.7462304,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315810,
+   "name": "Level Crossing #8021315810",
+   "lat": 12.998427,
+   "lon": 77.7462133,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315811,
+   "name": "Level Crossing #8021315811",
+   "lat": 12.9984886,
+   "lon": 77.7461856,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315813,
+   "name": "Level Crossing #8021315813",
+   "lat": 12.9981522,
+   "lon": 77.7482222,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315816,
+   "name": "Level Crossing #8021315816",
+   "lat": 12.9967168,
+   "lon": 77.7456927,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315817,
+   "name": "Level Crossing #8021315817",
+   "lat": 12.9959192,
+   "lon": 77.7453491,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315818,
+   "name": "Level Crossing #8021315818",
+   "lat": 12.9968716,
+   "lon": 77.7425746,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315819,
+   "name": "Level Crossing #8021315819",
+   "lat": 12.9968031,
+   "lon": 77.7426284,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315820,
+   "name": "Level Crossing #8021315820",
+   "lat": 12.9889156,
+   "lon": 77.7419389,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315821,
+   "name": "Level Crossing #8021315821",
+   "lat": 12.9889125,
+   "lon": 77.7419643,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315822,
+   "name": "Level Crossing #8021315822",
+   "lat": 12.9889117,
+   "lon": 77.7420034,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315823,
+   "name": "Level Crossing #8021315823",
+   "lat": 12.9971788,
+   "lon": 77.743054,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315824,
+   "name": "Level Crossing #8021315824",
+   "lat": 12.9972657,
+   "lon": 77.7430491,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315826,
+   "name": "Level Crossing #8021315826",
+   "lat": 12.9975759,
+   "lon": 77.7428219,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315827,
+   "name": "Level Crossing #8021315827",
+   "lat": 12.9977295,
+   "lon": 77.7427241,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315828,
+   "name": "Level Crossing #8021315828",
+   "lat": 12.9980032,
+   "lon": 77.742638,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315829,
+   "name": "Level Crossing #8021315829",
+   "lat": 12.998136,
+   "lon": 77.7425326,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315830,
+   "name": "Level Crossing #8021315830",
+   "lat": 12.99819,
+   "lon": 77.7425098,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315831,
+   "name": "Level Crossing #8021315831",
+   "lat": 12.9982263,
+   "lon": 77.7424927,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315832,
+   "name": "Level Crossing #8021315832",
+   "lat": 12.9982705,
+   "lon": 77.7424617,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315833,
+   "name": "Level Crossing #8021315833",
+   "lat": 12.9983139,
+   "lon": 77.7423977,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315834,
+   "name": "Level Crossing #8021315834",
+   "lat": 12.9983543,
+   "lon": 77.7423412,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315835,
+   "name": "Level Crossing #8021315835",
+   "lat": 12.9983796,
+   "lon": 77.7423015,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315836,
+   "name": "Level Crossing #8021315836",
+   "lat": 12.9972532,
+   "lon": 77.7363116,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315837,
+   "name": "Level Crossing #8021315837",
+   "lat": 12.9972317,
+   "lon": 77.7363193,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315838,
+   "name": "Level Crossing #8021315838",
+   "lat": 12.9971941,
+   "lon": 77.7363347,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315839,
+   "name": "Level Crossing #8021315839",
+   "lat": 12.9971168,
+   "lon": 77.736363,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315840,
+   "name": "Level Crossing #8021315840",
+   "lat": 12.997076,
+   "lon": 77.7363733,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315841,
+   "name": "Level Crossing #8021315841",
+   "lat": 12.9970302,
+   "lon": 77.7363823,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315842,
+   "name": "Level Crossing #8021315842",
+   "lat": 12.996988,
+   "lon": 77.7363897,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315843,
+   "name": "Level Crossing #8021315843",
+   "lat": 12.9968612,
+   "lon": 77.7365701,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315844,
+   "name": "Level Crossing #8021315844",
+   "lat": 12.9966527,
+   "lon": 77.7365051,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315845,
+   "name": "Level Crossing #8021315845",
+   "lat": 12.9966179,
+   "lon": 77.7365004,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315846,
+   "name": "Level Crossing #8021315846",
+   "lat": 12.9964593,
+   "lon": 77.7364827,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315847,
+   "name": "Level Crossing #8021315847",
+   "lat": 12.9960593,
+   "lon": 77.7363142,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315848,
+   "name": "Level Crossing #8021315848",
+   "lat": 12.9960067,
+   "lon": 77.7363038,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315849,
+   "name": "Level Crossing #8021315849",
+   "lat": 12.9970039,
+   "lon": 77.7336077,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8021315850,
+   "name": "Level Crossing #8021315850",
+   "lat": 12.9970612,
+   "lon": 77.7336258,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8463771241,
+   "name": "Level Crossing #8463771241",
+   "lat": 12.9756109,
+   "lon": 77.5673655,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8463771242,
+   "name": "Level Crossing #8463771242",
+   "lat": 12.9756393,
+   "lon": 77.5675013,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8463776642,
+   "name": "Level Crossing #8463776642",
+   "lat": 12.974366,
+   "lon": 77.5691281,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8463776648,
+   "name": "Level Crossing #8463776648",
+   "lat": 12.9800638,
+   "lon": 77.5692365,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8463776649,
+   "name": "Level Crossing #8463776649",
+   "lat": 12.9800249,
+   "lon": 77.5693107,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8463776659,
+   "name": "Level Crossing #8463776659",
+   "lat": 12.9745668,
+   "lon": 77.567131,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8463776660,
+   "name": "Level Crossing #8463776660",
+   "lat": 12.9745765,
+   "lon": 77.5670817,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8463776661,
+   "name": "Level Crossing #8463776661",
+   "lat": 12.9745962,
+   "lon": 77.5669819,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8463776662,
+   "name": "Level Crossing #8463776662",
+   "lat": 12.9745863,
+   "lon": 77.5670319,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8463776663,
+   "name": "Level Crossing #8463776663",
+   "lat": 12.9746076,
+   "lon": 77.566924,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8463776664,
+   "name": "Level Crossing #8463776664",
+   "lat": 12.9753116,
+   "lon": 77.5677976,
+   "barrier": "unknown"
+  },
+  {
+   "id": 8463776666,
+   "name": "Level Crossing #8463776666",
+   "lat": 12.9742207,
+   "lon": 77.5679354,
+   "barrier": "unknown"
+  },
+  {
+   "id": 9626130068,
+   "name": "Level Crossing #9626130068",
+   "lat": 13.147398,
+   "lon": 77.5702847,
+   "barrier": "unknown"
+  },
+  {
+   "id": 9635256981,
+   "name": "Level Crossing #9635256981",
+   "lat": 13.0401574,
+   "lon": 77.5438342,
+   "barrier": "unknown"
+  },
+  {
+   "id": 9635258267,
+   "name": "Level Crossing #9635258267",
+   "lat": 13.0675493,
+   "lon": 77.51589,
+   "barrier": "full"
+  },
+  {
+   "id": 9635264181,
+   "name": "Level Crossing #9635264181",
+   "lat": 13.0927997,
+   "lon": 77.4886835,
+   "barrier": "unknown"
+  },
+  {
+   "id": 9635264182,
+   "name": "Level Crossing #9635264182",
+   "lat": 13.0928668,
+   "lon": 77.4886954,
+   "barrier": "unknown"
+  },
+  {
+   "id": 9700106343,
+   "name": "Level Crossing #9700106343",
+   "lat": 12.992536,
+   "lon": 77.7450357,
+   "barrier": "unknown"
+  },
+  {
+   "id": 9700303063,
+   "name": "Level Crossing #9700303063",
+   "lat": 12.9861435,
+   "lon": 77.7693151,
+   "barrier": "unknown"
+  },
+  {
+   "id": 9700303064,
+   "name": "Level Crossing #9700303064",
+   "lat": 12.9861383,
+   "lon": 77.7692489,
+   "barrier": "unknown"
+  },
+  {
+   "id": 9700303065,
+   "name": "Level Crossing #9700303065",
+   "lat": 12.9861331,
+   "lon": 77.7691795,
+   "barrier": "unknown"
+  },
+  {
+   "id": 9700303066,
+   "name": "Level Crossing #9700303066",
+   "lat": 12.9860965,
+   "lon": 77.7685322,
+   "barrier": "unknown"
+  },
+  {
+   "id": 9700303067,
+   "name": "Level Crossing #9700303067",
+   "lat": 12.9860913,
+   "lon": 77.7684821,
+   "barrier": "unknown"
+  },
+  {
+   "id": 9700303068,
+   "name": "Level Crossing #9700303068",
+   "lat": 12.9860861,
+   "lon": 77.7684215,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10003706927,
+   "name": "Level Crossing #10003706927",
+   "lat": 12.8668484,
+   "lon": 77.7097648,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10081167401,
+   "name": "Level Crossing #10081167401",
+   "lat": 13.0010239,
+   "lon": 77.6713496,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10081167402,
+   "name": "Level Crossing #10081167402",
+   "lat": 13.0010737,
+   "lon": 77.671366,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10172010087,
+   "name": "Level Crossing #10172010087",
+   "lat": 13.0458673,
+   "lon": 77.5808454,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10181984154,
+   "name": "Level Crossing #10181984154",
+   "lat": 12.9836781,
+   "lon": 77.649455,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10182390933,
+   "name": "Level Crossing #10182390933",
+   "lat": 12.9191988,
+   "lon": 77.7053019,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208827705,
+   "name": "Level Crossing #10208827705",
+   "lat": 13.1103335,
+   "lon": 77.585076,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208827706,
+   "name": "Level Crossing #10208827706",
+   "lat": 13.1104312,
+   "lon": 77.5852908,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208827707,
+   "name": "Level Crossing #10208827707",
+   "lat": 13.110017,
+   "lon": 77.5857711,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208827708,
+   "name": "Level Crossing #10208827708",
+   "lat": 13.1102093,
+   "lon": 77.5862062,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208827709,
+   "name": "Level Crossing #10208827709",
+   "lat": 13.1104536,
+   "lon": 77.5868164,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208827710,
+   "name": "Level Crossing #10208827710",
+   "lat": 13.1105335,
+   "lon": 77.5870156,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208827711,
+   "name": "Level Crossing #10208827711",
+   "lat": 13.1106077,
+   "lon": 77.5872011,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208850156,
+   "name": "Level Crossing #10208850156",
+   "lat": 13.106352,
+   "lon": 77.5872847,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208850157,
+   "name": "Level Crossing #10208850157",
+   "lat": 13.1064023,
+   "lon": 77.5873979,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208850158,
+   "name": "Level Crossing #10208850158",
+   "lat": 13.1068582,
+   "lon": 77.5884237,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208850159,
+   "name": "Level Crossing #10208850159",
+   "lat": 13.1068909,
+   "lon": 77.5884972,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208850160,
+   "name": "Level Crossing #10208850160",
+   "lat": 13.1069631,
+   "lon": 77.5886597,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208850161,
+   "name": "Level Crossing #10208850161",
+   "lat": 13.1070457,
+   "lon": 77.5888454,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208850162,
+   "name": "Level Crossing #10208850162",
+   "lat": 13.1070363,
+   "lon": 77.5888244,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208850163,
+   "name": "Level Crossing #10208850163",
+   "lat": 13.1070769,
+   "lon": 77.5889158,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208850164,
+   "name": "Level Crossing #10208850164",
+   "lat": 13.1071217,
+   "lon": 77.5890166,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208850165,
+   "name": "Level Crossing #10208850165",
+   "lat": 13.1071689,
+   "lon": 77.589123,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208851503,
+   "name": "Level Crossing #10208851503",
+   "lat": 13.110641,
+   "lon": 77.5872828,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208851504,
+   "name": "Level Crossing #10208851504",
+   "lat": 13.110688,
+   "lon": 77.5874267,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10208919620,
+   "name": "Level Crossing #10208919620",
+   "lat": 12.9975094,
+   "lon": 77.7428743,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10538840642,
+   "name": "Level Crossing #10538840642",
+   "lat": 13.0007246,
+   "lon": 77.6920181,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10538840643,
+   "name": "Level Crossing #10538840643",
+   "lat": 13.000842,
+   "lon": 77.6920227,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10538840644,
+   "name": "Level Crossing #10538840644",
+   "lat": 13.000891,
+   "lon": 77.6920258,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10538840645,
+   "name": "Level Crossing #10538840645",
+   "lat": 13.0009748,
+   "lon": 77.6920301,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10538840646,
+   "name": "Level Crossing #10538840646",
+   "lat": 13.001022,
+   "lon": 77.6920328,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10538840647,
+   "name": "Level Crossing #10538840647",
+   "lat": 13.001095,
+   "lon": 77.6920374,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10538840648,
+   "name": "Level Crossing #10538840648",
+   "lat": 13.0011605,
+   "lon": 77.6920406,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10538840649,
+   "name": "Level Crossing #10538840649",
+   "lat": 13.0013313,
+   "lon": 77.6920546,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10538840650,
+   "name": "Level Crossing #10538840650",
+   "lat": 13.0013974,
+   "lon": 77.6920589,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10538840651,
+   "name": "Level Crossing #10538840651",
+   "lat": 13.0016242,
+   "lon": 77.6920741,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10862101517,
+   "name": "Level Crossing #10862101517",
+   "lat": 12.9746804,
+   "lon": 77.5684491,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10988941931,
+   "name": "Level Crossing #10988941931",
+   "lat": 12.974608,
+   "lon": 77.6587503,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10988941932,
+   "name": "Level Crossing #10988941932",
+   "lat": 12.9760516,
+   "lon": 77.6591875,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10988941933,
+   "name": "Level Crossing #10988941933",
+   "lat": 12.976005,
+   "lon": 77.6557924,
+   "barrier": "unknown"
+  },
+  {
+   "id": 10988941935,
+   "name": "Level Crossing #10988941935",
+   "lat": 12.9770275,
+   "lon": 77.6547908,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11013431943,
+   "name": "Level Crossing #11013431943",
+   "lat": 12.999922,
+   "lon": 77.696004,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11013431944,
+   "name": "Level Crossing #11013431944",
+   "lat": 12.999971,
+   "lon": 77.6960201,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11029989148,
+   "name": "Level Crossing #11029989148",
+   "lat": 12.9510869,
+   "lon": 77.5575942,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11029989150,
+   "name": "Level Crossing #11029989150",
+   "lat": 12.9516102,
+   "lon": 77.5559159,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11048549560,
+   "name": "Level Crossing #11048549560",
+   "lat": 13.043412,
+   "lon": 77.5334932,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11050481258,
+   "name": "Level Crossing #11050481258",
+   "lat": 12.9964951,
+   "lon": 77.7422543,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11054542384,
+   "name": "Level Crossing #11054542384",
+   "lat": 12.9754716,
+   "lon": 77.5676865,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11054542386,
+   "name": "Level Crossing #11054542386",
+   "lat": 12.973182,
+   "lon": 77.5678973,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11054542387,
+   "name": "Level Crossing #11054542387",
+   "lat": 12.9731367,
+   "lon": 77.5678465,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11054542395,
+   "name": "Level Crossing #11054542395",
+   "lat": 12.9731997,
+   "lon": 77.567913,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11054590340,
+   "name": "Level Crossing #11054590340",
+   "lat": 12.9740816,
+   "lon": 77.5693338,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11054590341,
+   "name": "Level Crossing #11054590341",
+   "lat": 12.9740984,
+   "lon": 77.5692714,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11054590342,
+   "name": "Level Crossing #11054590342",
+   "lat": 12.9740894,
+   "lon": 77.5693024,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11054622951,
+   "name": "Level Crossing #11054622951",
+   "lat": 12.9762018,
+   "lon": 77.5677114,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11054622952,
+   "name": "Level Crossing #11054622952",
+   "lat": 12.9762041,
+   "lon": 77.567718,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11055572905,
+   "name": "Level Crossing #11055572905",
+   "lat": 12.9802801,
+   "lon": 77.5692058,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11204167496,
+   "name": "Level Crossing #11204167496",
+   "lat": 13.1363119,
+   "lon": 77.5890526,
+   "barrier": "full"
+  },
+  {
+   "id": 11214904153,
+   "name": "Level Crossing #11214904153",
+   "lat": 13.0090317,
+   "lon": 77.5599649,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11214904154,
+   "name": "Level Crossing #11214904154",
+   "lat": 13.0090319,
+   "lon": 77.5599167,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11254487511,
+   "name": "Level Crossing #11254487511",
+   "lat": 12.8393173,
+   "lon": 77.7124397,
+   "barrier": "half"
+  },
+  {
+   "id": 11254487512,
+   "name": "Level Crossing #11254487512",
+   "lat": 12.8569409,
+   "lon": 77.7107334,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11254487513,
+   "name": "Level Crossing #11254487513",
+   "lat": 12.8527193,
+   "lon": 77.711144,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11254559327,
+   "name": "Level Crossing #11254559327",
+   "lat": 12.8770978,
+   "lon": 77.708793,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11254559328,
+   "name": "Level Crossing #11254559328",
+   "lat": 12.8686605,
+   "lon": 77.7095971,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11254559329,
+   "name": "Level Crossing #11254559329",
+   "lat": 12.8715128,
+   "lon": 77.7093305,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11254559330,
+   "name": "Level Crossing #11254559330",
+   "lat": 12.8706912,
+   "lon": 77.7094091,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11254559331,
+   "name": "Level Crossing #11254559331",
+   "lat": 12.8700309,
+   "lon": 77.7094702,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11254559332,
+   "name": "Level Crossing #11254559332",
+   "lat": 12.8766981,
+   "lon": 77.708906,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11254559333,
+   "name": "Level Crossing #11254559333",
+   "lat": 12.8770015,
+   "lon": 77.7088768,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11254559334,
+   "name": "Level Crossing #11254559334",
+   "lat": 12.8750845,
+   "lon": 77.7090439,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11254559335,
+   "name": "Level Crossing #11254559335",
+   "lat": 12.8728839,
+   "lon": 77.7092424,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11254559336,
+   "name": "Level Crossing #11254559336",
+   "lat": 12.8723398,
+   "lon": 77.7092996,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11254599737,
+   "name": "Level Crossing #11254599737",
+   "lat": 12.8726346,
+   "lon": 77.7092686,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11254599738,
+   "name": "Level Crossing #11254599738",
+   "lat": 12.8673584,
+   "lon": 77.7097746,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11254599739,
+   "name": "Level Crossing #11254599739",
+   "lat": 12.8759408,
+   "lon": 77.708979,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11254599741,
+   "name": "Level Crossing #11254599741",
+   "lat": 12.8668935,
+   "lon": 77.7098165,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11268852989,
+   "name": "Level Crossing #11268852989",
+   "lat": 12.8361945,
+   "lon": 77.7127037,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11268852997,
+   "name": "Level Crossing #11268852997",
+   "lat": 12.8361864,
+   "lon": 77.71264,
+   "barrier": "unknown"
+  },
+  {
+   "id": 11515633685,
+   "name": "Level Crossing #11515633685",
+   "lat": 13.0262141,
+   "lon": 77.620035,
+   "barrier": "yes"
+  },
+  {
+   "id": 12153025275,
+   "name": "Level Crossing #12153025275",
+   "lat": 13.0262272,
+   "lon": 77.6200021,
+   "barrier": "unknown"
+  },
+  {
+   "id": 12397714529,
+   "name": "Level Crossing #12397714529",
+   "lat": 13.0288409,
+   "lon": 77.6157416,
+   "barrier": "unknown"
+  },
+  {
+   "id": 12475213527,
+   "name": "Level Crossing #12475213527",
+   "lat": 13.1107399,
+   "lon": 77.5857834,
+   "barrier": "unknown"
+  },
+  {
+   "id": 12475213528,
+   "name": "Level Crossing #12475213528",
+   "lat": 13.1105504,
+   "lon": 77.5854703,
+   "barrier": "unknown"
+  },
+  {
+   "id": 12848445717,
+   "name": "Level Crossing #12848445717",
+   "lat": 12.9236187,
+   "lon": 77.4939522,
+   "barrier": "unknown"
+  },
+  {
+   "id": 13342713112,
+   "name": "Level Crossing #13342713112",
+   "lat": 12.9086469,
+   "lon": 77.7058237,
+   "barrier": "unknown"
+  },
+  {
+   "id": 13342713113,
+   "name": "Level Crossing #13342713113",
+   "lat": 12.9086424,
+   "lon": 77.7057608,
+   "barrier": "unknown"
+  }
+ ]
+}

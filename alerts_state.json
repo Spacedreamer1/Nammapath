@@ -1,0 +1,200 @@
+{
+ "flood_seq": 8,
+ "em_seq": 3,
+ "floods": [
+  {
+   "zone_id": "FL001",
+   "name": "Kengeri Satellite Town Underpass",
+   "lat": 12.9178,
+   "lon": 77.4848,
+   "radius_m": 160.0,
+   "depth_cm": 18.0,
+   "severity": "WATERLOGGED",
+   "flood_reports": {},
+   "clear_reports": {},
+   "updated_at": "2026-12-21T20:50:52.996213+05:30",
+   "preset": true
+  },
+  {
+   "zone_id": "FL002",
+   "name": "Nayandahalli Junction Underpass",
+   "lat": 12.9428,
+   "lon": 77.5218,
+   "radius_m": 180.0,
+   "depth_cm": 22.0,
+   "severity": "WATERLOGGED",
+   "flood_reports": {},
+   "clear_reports": {},
+   "updated_at": "2026-12-21T20:50:52.996213+05:30",
+   "preset": true
+  },
+  {
+   "zone_id": "FL003",
+   "name": "Silk Board Junction",
+   "lat": 12.9177,
+   "lon": 77.6238,
+   "radius_m": 220.0,
+   "depth_cm": 38.0,
+   "severity": "FLOODED_IMPASSABLE",
+   "flood_reports": {},
+   "clear_reports": {},
+   "updated_at": "2026-12-21T20:50:52.996213+05:30",
+   "preset": true
+  },
+  {
+   "zone_id": "FL004",
+   "name": "Bellandur / Ecospace ORR",
+   "lat": 12.9279,
+   "lon": 77.6762,
+   "radius_m": 240.0,
+   "depth_cm": 25.0,
+   "severity": "WATERLOGGED",
+   "flood_reports": {},
+   "clear_reports": {},
+   "updated_at": "2026-12-21T20:50:52.996213+05:30",
+   "preset": true
+  },
+  {
+   "zone_id": "FL005",
+   "name": "Hebbal Underpass",
+   "lat": 13.0358,
+   "lon": 77.597,
+   "radius_m": 200.0,
+   "depth_cm": 10.0,
+   "severity": "WATCH",
+   "flood_reports": {},
+   "clear_reports": {},
+   "updated_at": "2026-12-21T20:50:52.996213+05:30",
+   "preset": true
+  },
+  {
+   "zone_id": "FL006",
+   "name": "KR Puram Approach Road",
+   "lat": 13.0002,
+   "lon": 77.6746,
+   "radius_m": 180.0,
+   "depth_cm": 20.0,
+   "severity": "WATERLOGGED",
+   "flood_reports": {},
+   "clear_reports": {},
+   "updated_at": "2026-12-21T20:50:52.996213+05:30",
+   "preset": true
+  },
+  {
+   "zone_id": "FL007",
+   "name": "Shantinagar Double Road",
+   "lat": 12.957,
+   "lon": 77.5985,
+   "radius_m": 160.0,
+   "depth_cm": 8.0,
+   "severity": "WATCH",
+   "flood_reports": {},
+   "clear_reports": {},
+   "updated_at": "2026-12-21T20:50:52.996213+05:30",
+   "preset": true
+  },
+  {
+   "zone_id": "FL008",
+   "name": "KR Circle Underpass",
+   "lat": 12.9762,
+   "lon": 77.5866,
+   "radius_m": 170.0,
+   "depth_cm": 8.0,
+   "severity": "WATCH",
+   "flood_reports": {},
+   "clear_reports": {},
+   "updated_at": "2026-12-22T21:53:45.132683+05:30",
+   "preset": true
+  }
+ ],
+ "corridors": [
+  {
+   "corridor_id": "EM001",
+   "name": "Kengeri \u2192 NIMHANS Trauma Corridor",
+   "vehicle_type": "AMBULANCE",
+   "status": "ACTIVE",
+   "priority_buffer_m": 250.0,
+   "eta_mins": 14.0,
+   "waypoints": [
+    [
+     12.9177,
+     77.484
+    ],
+    [
+     12.9315,
+     77.5064
+    ],
+    [
+     12.9415,
+     77.522
+    ],
+    [
+     12.9502,
+     77.539
+    ],
+    [
+     12.9522,
+     77.568
+    ],
+    [
+     12.943,
+     77.5966
+    ]
+   ],
+   "updated_at": "2026-12-21T20:50:52.996311+05:30",
+   "preset": true
+  },
+  {
+   "corridor_id": "EM002",
+   "name": "Victoria Hospital \u2192 Manipal Old Airport Rd",
+   "vehicle_type": "TRAUMA",
+   "status": "ACTIVE",
+   "priority_buffer_m": 250.0,
+   "eta_mins": 11.0,
+   "waypoints": [
+    [
+     12.9636,
+     77.574
+    ],
+    [
+     12.9648,
+     77.596
+    ],
+    [
+     12.961,
+     77.624
+    ],
+    [
+     12.9585,
+     77.6488
+    ]
+   ],
+   "updated_at": "2026-12-21T20:50:52.996311+05:30",
+   "preset": true
+  },
+  {
+   "corridor_id": "EM003",
+   "name": "Hebbal \u2192 MS Ramaiah Emergency Corridor",
+   "vehicle_type": "FIRE",
+   "status": "STANDBY",
+   "priority_buffer_m": 250.0,
+   "eta_mins": 8.0,
+   "waypoints": [
+    [
+     13.0358,
+     77.597
+    ],
+    [
+     13.032,
+     77.5815
+    ],
+    [
+     13.0285,
+     77.5695
+    ]
+   ],
+   "updated_at": "2026-12-21T20:50:52.996311+05:30",
+   "preset": true
+  }
+ ]
+}
